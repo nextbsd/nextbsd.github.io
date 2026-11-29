@@ -63,9 +63,12 @@
     <p class="kicker">About NextBSD</p>
     <h2 class="section-title">Mach and BSD, together again.</h2>
     <p class="section-lede">
-      NextBSD is a desktop and a server that work like appliances: each finds its
-      hardware and the network by itself, and updates as a whole. NextBSD Desktop is for your own computer; NextBSD Server
-      is a home server for hobbyists.
+      NextBSD imagines where Mach and BSD would be today if they had stayed open and
+      kept going. It comes in two forms: a desktop appliance, and a home server
+      appliance for hobbyists. Each finds its hardware and the network by itself, and
+      updates as a whole. NextBSD can also be extended by third parties into a more
+      typical distribution, the way <a href="desktop.html">Gershwin on NextBSD</a>
+      does, and at least one more desktop option may arrive in the near future.
     </p>
 
     <div class="edition" style="--edition-accent: var(--accent-y);">
@@ -139,6 +142,93 @@
       </figure></li>
       </ul>
     </div>
+
+    <h3 class="compare-title">How NextBSD does things differently</h3>
+    <div class="compare-wrap">
+      <table class="compare">
+        <thead>
+          <tr><th scope="col"></th><th scope="col">A typical Linux distribution</th><th scope="col">NextBSD</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+          <th scope="row">The system</th>
+          <td>A kernel plus thousands of separately made packages, assembled differently by each distribution</td>
+          <td>One kernel and base system, made and released together</td>
+        </tr>
+        <tr>
+          <th scope="row">Size</th>
+          <td>Packaged for thousands of different options and combinations, so a desktop installer is commonly 2 to 6&nbsp;GB</td>
+          <td>Packaged with only what the system needs: the desktop installer is about 1&nbsp;GB, half the size or less</td>
+        </tr>
+        <tr>
+          <th scope="row">Updates</th>
+          <td>Package by package, each with its own dependencies</td>
+          <td>The whole system at once; the previous version stays installed to go back to</td>
+        </tr>
+        <tr>
+          <th scope="row">Startup and services</th>
+          <td>systemd, or another init, plus its configuration</td>
+          <td>launchd, from Apple&rsquo;s Darwin</td>
+        </tr>
+        <tr>
+          <th scope="row">Graphics</th>
+          <td>X11 or Wayland, plus a compositor and a desktop on top</td>
+          <td>WindowServer, one display server built into the system; Xlibre.app runs X11 apps when you need them</td>
+        </tr>
+        <tr>
+          <th scope="row">Desktop and apps</th>
+          <td>Many desktops to choose from (GNOME, KDE and more), each its own way</td>
+          <td>One desktop: GNUstep&rsquo;s AppKit, so every app looks and works alike</td>
+        </tr>
+        <tr>
+          <th scope="row">Installing apps</th>
+          <td>Apps built with many different toolkits (GTK, Qt, Electron and more), as packages spread across the system or as Flatpak and Snap bundles that carry their own runtimes</td>
+          <td>Only fully native, self-contained .app bundles, from Software.app</td>
+        </tr>
+        <tr>
+          <th scope="row">Finding the network</th>
+          <td>Varies by distribution; often set up by hand</td>
+          <td>Bonjour built in: machines and shares find each other by name</td>
+        </tr>
+        <tr>
+          <th scope="row">Accounts on a home server</th>
+          <td>Samba, LDAP and the like, set up by hand</td>
+          <td>Directory services: join the server and its accounts work everywhere</td>
+        </tr>
+        <tr>
+          <th scope="row">Storage</th>
+          <td>ext4 or Btrfs by default; ZFS only as an add-on built outside the kernel</td>
+          <td>ZFS built in: storage pools, snapshots and mirrored disks, manageable from Server.app</td>
+        </tr>
+        <tr>
+          <th scope="row">Containers</th>
+          <td>Docker or Podman, added on top of the kernel&rsquo;s namespaces and cgroups</td>
+          <td>Jails, built in and manageable from Server.app, and moved or cloned seamlessly to another NextBSD host by dropping them on it</td>
+        </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 class="compare-title">Where it comes from</h3>
+    <p class="section-lede">
+      Mach began at Carnegie Mellon in the 1980s as a new kernel to take the place of
+      BSD&rsquo;s, with Berkeley&rsquo;s BSD running on top of it.
+    </p>
+    <p class="section-lede">
+      Steve Jobs founded NeXT in 1985, and in 1989 it shipped NeXTSTEP: Mach and BSD
+      together under an object-oriented application framework years ahead of its
+      time. With Objective-C and Interface Builder, developers built in weeks what
+      took months elsewhere. Tim Berners-Lee wrote the first web browser on a NeXT in
+      1990, and id Software built Doom&rsquo;s tools on one. In 1994 NeXT and Sun
+      published those frameworks as the OpenStep standard.
+    </p>
+    <p class="section-lede">
+      Apple bought NeXT in 1997 and opened its core as Darwin in 1999, while GNUstep
+      had been building a free OpenStep since 1994. NextBSD puts those pieces back
+      together, and in 2026, after years of difficult work, they are finally usable
+      as two appliances.
+    </p>
+    <p class="section-lede"><a href="history.html">The full history &rarr;</a></p>
   </div>
 </section>
 

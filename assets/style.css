@@ -769,3 +769,49 @@
   .shot-frame img { width: 100%; height: 100%; object-fit: contain; display: block; }
   .shot-cap { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.5; }
   .shot-cap strong { color: var(--fg); font-weight: 600; }
+
+/* NextBSD vs a typical Linux distribution, on About. */
+.compare-title {
+  margin: 56px 0 18px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  color: var(--fg);
+}
+.compare-wrap { overflow-x: auto; margin-bottom: 64px; }
+.compare {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.compare th, .compare td {
+  text-align: left;
+  vertical-align: top;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.compare thead th {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--fg-mute);
+}
+.compare thead th:last-child { color: var(--accent-y); }
+.compare tbody th { width: 22%; font-weight: 600; color: var(--fg); }
+.compare tbody td { color: var(--fg-dim); width: 39%; }
+.compare tbody td:last-child { color: var(--fg); }
+@media (max-width: 640px) {
+  .compare, .compare tbody, .compare tr, .compare th, .compare td { display: block; width: auto; }
+  .compare thead { display: none; }
+  .compare tr { padding: 14px 0; border-bottom: 1px solid var(--line); }
+  .compare th, .compare td { border: 0; padding: 4px 0; }
+  .compare tbody td::before {
+    display: block;
+    font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--fg-mute);
+  }
+  .compare tbody td:nth-of-type(1)::before { content: "Typical Linux distribution"; }
+  .compare tbody td:nth-of-type(2)::before { content: "NextBSD"; color: var(--accent-y); }
+}
