@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<title>About NextBSD &mdash; NextBSD Desktop and NextBSD Server</title>
+<meta name="description" content="What NextBSD is, and who NextBSD Desktop and NextBSD Server are for.">
+<meta property="og:title" content="About NextBSD">
+<meta property="og:description" content="What NextBSD is, and who NextBSD Desktop and NextBSD Server are for.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://nextbsd.org/about.html">
+<link rel="canonical" href="https://nextbsd.org/about.html">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="page page-wide">
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a class="nav-brand" href="index.html">
+      <svg class="nav-brand-mark" viewBox="60 60 280 320"
+           xmlns="http://www.w3.org/2000/svg" role="img" aria-label="NextBSD cube">
+        <defs>
+          <linearGradient id="navcube-top" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%"   stop-color="#9a9aa6"/>
+            <stop offset="100%" stop-color="#5c5c66"/>
+          </linearGradient>
+          <linearGradient id="navcube-left" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%"   stop-color="#4a4a54"/>
+            <stop offset="100%" stop-color="#2a2a32"/>
+          </linearGradient>
+          <linearGradient id="navcube-right" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%"   stop-color="#70707c"/>
+            <stop offset="100%" stop-color="#44444e"/>
+          </linearGradient>
+        </defs>
+        <polygon points="200,60 340,140 200,220 60,140"   fill="url(#navcube-top)"/>
+        <polygon points="60,140 200,220 200,380 60,300"   fill="url(#navcube-left)"/>
+        <polygon points="340,140 200,220 200,380 340,300" fill="url(#navcube-right)"/>
+      </svg>
+      NextBSD
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Menu"
+            aria-expanded="false" aria-controls="nav-links">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <div class="nav-links" id="nav-links">
+      <a href="about.html" data-nav="about" class="active" aria-current="page">About</a>
+      <a href="history.html" data-nav="history">History</a>
+      <a href="team.html" data-nav="team">Team</a>
+      <a href="https://github.com/nextbsd/nextbsd/wiki">Documentation</a>
+      <a href="https://github.com/orgs/nextbsd/discussions">Discussions</a>
+      <a href="https://github.com/nextbsd/nextbsd">GitHub</a>
+    </div>
+  </div>
+</nav>
+
+<section id="about">
+  <div class="wrap">
+    <p class="kicker">About NextBSD</p>
+    <h2 class="section-title">Mach and BSD, together again.</h2>
+    <p class="section-lede">
+      NextBSD is a desktop and a server that work like appliances: each finds its
+      hardware and the network by itself, and updates as a whole. NextBSD Desktop is for your own computer; NextBSD Server
+      is a home server for hobbyists.
+    </p>
+
+    <div class="edition" style="--edition-accent: var(--accent-y);">
+      <div class="edition-head">
+        <p class="edition-tag">A desktop appliance</p>
+        <h3 class="edition-name">NextBSD Desktop</h3>
+        <p class="edition-desc">
+          A complete desktop that works as one piece, like an appliance, with its own
+          window server, file viewer and Dock, settings
+          apps for every part of the machine, apps from Software, and a WebKit browser.
+          It runs on Intel and AMD PCs, ARM computers and the Raspberry Pi 5, and
+          updates as a whole.
+        </p>
+      </div>
+      <ul class="shots">
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/desktop.png" alt="The NextBSD Desktop: the Workspace menu, the Dock and the Kaleidoscope background" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>The desktop.</strong> WindowServer, Workspace and the Dock, NextBSD&rsquo;s own.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/software.png" alt="Software.app showing Featured apps, New &amp; Noteworthy and Games" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Software.</strong> Find apps and install them with a click; Software builds them for you.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/browser-web.png" alt="Browser.app showing Wikipedia&rsquo;s article on the Mach kernel" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Browser.</strong> A real WebKit browser: tabs, a smart address bar, the whole web.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/workspace.png" alt="Workspace&rsquo;s File Viewer listing the apps in System" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Workspace.</strong> Your files, your apps and the system, in one file viewer.</figcaption>
+      </figure></li>
+      </ul>
+    </div>
+
+    <div class="edition" style="--edition-accent: var(--accent-c);">
+      <div class="edition-head">
+        <p class="edition-tag">A home server for hobbyists</p>
+        <h3 class="edition-name">NextBSD Server</h3>
+        <p class="edition-desc">
+          For the computer in the closet: a home lab or hobby server that runs without
+          a screen. You look after it from Server on a NextBSD Desktop &mdash; storage,
+          accounts, jails, updates and logs &mdash; for it and every other NextBSD
+          computer on your network, without learning a shell. Add the desktop to it any
+          time with <code>pkg install NextBSD-desktop</code>.
+        </p>
+      </div>
+      <ul class="shots">
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/server-console.png" alt="NextBSD Server&rsquo;s welcome screen on its console after booting the live ISO" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Ready at boot.</strong> Boot the Server ISO and it greets you on the console with the four things to do next.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/server-storage.png" alt="Server.app showing the storage pool and its disk" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Storage.</strong> See how full the disks are, check them for errors, add more.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/server-users.png" alt="Server.app showing user accounts" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Users.</strong> Add people, share accounts with the other computers on the network.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/server-jails.png" alt="Server.app showing a running jail" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Jails.</strong> Run services in their own jails: start, stop, back up, move.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/server-updates.png" alt="Server.app showing NextBSD updates" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Updates.</strong> Update when you choose, and go back if something is wrong.</figcaption>
+      </figure></li>
+      <li><figure class="shot">
+        <div class="shot-frame"><img src="assets/screens/server-logs.png" alt="Server.app showing crash dumps and recent events" loading="lazy"></div>
+        <figcaption class="shot-cap"><strong>Logs.</strong> Who&rsquo;s connected, recent events, and crash reports from your other computers.</figcaption>
+      </figure></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="colophon">
+      <span>&copy; 2026 The NextBSD Project</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+
+</body>
+</html>
