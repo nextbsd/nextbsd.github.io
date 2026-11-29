@@ -8,8 +8,8 @@ Static HTML with no build step; GitHub Pages serves the files directly.
 | File | Page |
 | --- | --- |
 | `index.html` | Landing page &mdash; logo, tagline, download CTA |
-| `why.html` | Why NextBSD &mdash; the feature case |
-| `status.html` | Component-by-component status |
+| `about.html` | About &mdash; what NextBSD is, and who Desktop and Server are for |
+| `why.html` | Redirects to About |
 | `history.html` | Timeline, Bell Labs to now |
 | `team.html` | Who's building it |
 

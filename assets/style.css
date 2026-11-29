@@ -746,3 +746,26 @@
   .choice-cta .btn { display: flex; justify-content: center; width: 100%; }
   .choice-note { margin: 0; font-size: 13px; color: var(--fg-mute); }
   .choice-footnote { margin: 36px 0 0; text-align: center; color: var(--fg-mute); font-size: 14px; }
+
+  /* ---------- About: screenshot grids ---------- */
+  .edition { margin-top: 56px; }
+  .edition-head { display: flex; flex-direction: column; gap: 6px; margin-bottom: 20px; }
+  .edition-tag {
+    margin: 0; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+    color: var(--edition-accent, var(--accent-c));
+  }
+  .edition-name { margin: 0; font-size: 28px; font-weight: 600; color: var(--fg); }
+  .edition-desc { margin: 0; max-width: 68ch; color: var(--fg-dim); line-height: 1.6; }
+  .shots {
+    list-style: none; margin: 0; padding: 0;
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px;
+  }
+  @media (max-width: 760px) { .shots { grid-template-columns: 1fr; } }
+  .shot { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .shot-frame {
+    aspect-ratio: 16 / 10; background: #050507; border: 1px solid var(--line);
+    border-radius: 10px; overflow: hidden; display: grid; place-items: center;
+  }
+  .shot-frame img { width: 100%; height: 100%; object-fit: contain; display: block; }
+  .shot-cap { margin: 0; font-size: 14px; color: var(--fg-dim); line-height: 1.5; }
+  .shot-cap strong { color: var(--fg); font-weight: 600; }
