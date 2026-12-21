@@ -231,6 +231,13 @@
     gap: 14px;
     flex-wrap: wrap;
   }
+  .cta-note {
+    margin: 14px auto 0;
+    color: var(--fg-mute);
+    font-size: 13px;
+    letter-spacing: 0.3px;
+  }
+  .cta-note a { color: var(--fg-dim); }
   .btn {
     display: inline-flex;
     align-items: center;
